@@ -1,0 +1,22 @@
+{
+  "name": "boiler-plate-exam-2",
+  "version": "1.0.0",
+  "main": "Soal-1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samosa76/boiler-plate-exam-2.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/samosa76/boiler-plate-exam-2/issues"
+  },
+  "homepage": "https://github.com/samosa76/boiler-plate-exam-2#readme",
+  "description": "",
+  "dependencies": {
+    "create-react-app": "^5.1.0"
+  }
+}

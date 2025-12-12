@@ -4,7 +4,7 @@
  * 
  */
 
-const gender = "M"
+let gender = "M"
 
 if (gender == "M") {
     gender = "Laki-Laki"
